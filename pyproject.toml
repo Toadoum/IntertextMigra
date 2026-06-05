@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intertextmigra"
+version = "1.0.0"
+description = "Detecting experiential intertextuality across migration narratives"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Sakayo Toadoum Sari", email = "toadoum@cril.fr"},
+]
+keywords = ["intertextuality", "migration", "discourse", "NLP", "French"]
+dependencies = [
+    "numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.3",
+    "pandas>=2.0", "pyyaml>=6.0", "krippendorff>=0.6",
+    "spacy>=3.7", "sentence-transformers>=2.2",
+    "transformers>=4.36", "torch>=2.1",
+    "bitsandbytes>=0.41", "accelerate>=0.25",
+]
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.1"]
+[project.urls]
+Repository = "https://github.com/Toadoum/IntertextMigra"
+[tool.setuptools.packages.find]
+include = ["intertextmigra*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+index,sentence1,sentence2,score,source_balkan,source_trans_saharan,pair_id,theme_label,pair_type,Marie,Véronique,expert_consensus
+0,"J'ai payé le passeur pour traverser.","Le passeur nous a demandé beaucoup d'argent.",0.1,balkan_001,saharan_001,sample_001,passeur_exploitation,cross,0.8,0.64,0.72
+1,"On a marché trois jours dans le désert.","Il faisait très chaud sans rien à boire.",0.05,balkan_002,saharan_002,sample_002,traversee_dangereuse|mort_danger_vital,cross,0.7,0.6,0.65
+2,"La police nous a arrêtés à la frontière.","Les policiers m'ont pris mon téléphone.",0.08,balkan_001,saharan_003,sample_003,violence_police,cross,,,0.55
+3,"Mon père m'a dit de partir.","Ma famille a vendu des choses pour mon voyage.",0.02,balkan_002,saharan_001,sample_004,motivation_depart|famille_separation,cross,,,0.3
+4,"Mon rêve c'est de devenir footballeur.","Je veux jouer au football dans un grand club.",0.03,balkan_001,saharan_002,sample_005,reve_football,cross,0.9,0.8,0.85

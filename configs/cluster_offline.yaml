@@ -1,0 +1,18 @@
+data_dir: data
+output_dir: results_cluster
+spacy_model: ./models/fr_dep_news_trf
+spacy_fallback: ./models/fr_core_news_sm
+embed_models:
+  CamemBERT-STS: ./models/camembert-sts
+  multi-MiniLM: ./models/multi-minilm
+  LaBSE: ./models/labse
+  e5-large: ./models/e5-large
+llm_models:
+  Qwen2.5-7B: ./models/qwen2.5-7b
+  Mistral-7B: ./models/mistral-7b
+llm_quantize: "4bit"
+llm_temperature: 0.1
+llm_max_tokens: 256
+hybrid_cv_folds: 5
+seed: 42
+device: auto

@@ -1,0 +1,18 @@
+data_dir: data
+output_dir: results
+spacy_model: fr_dep_news_trf
+spacy_fallback: fr_core_news_sm
+embed_models:
+  CamemBERT-STS: dangvantuan/sentence-camembert-large
+  multi-MiniLM: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  LaBSE: sentence-transformers/LaBSE
+  e5-large: intfloat/multilingual-e5-large
+llm_models:
+  Qwen2.5-7B: Qwen/Qwen2.5-7B-Instruct
+  Mistral-7B: mistralai/Mistral-7B-Instruct-v0.3
+llm_quantize: "4bit"
+llm_temperature: 0.1
+llm_max_tokens: 256
+hybrid_cv_folds: 5
+seed: 42
+device: auto
