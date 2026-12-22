@@ -1,0 +1,18 @@
+IntertextMigra
+Copyright 2026 Sakayo Toadoum Sari, CRIL-CNRS, Université d'Artois
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Developed as part of the ANR HYCI Project (ANR-22-CE55-0010), with support
+from the Hauts-de-France region.
+
+-------------------------------------------------------------------------------
+DATA NOTICE
+
+The Apache License covers the CODE in this repository only. It does NOT cover
+the migration narrative data, which is sensitive (interviews with minors at
+transit points) and is NOT distributed here. Access to the data is subject to
+separate ethical review. Contact the ANR HYCI project (ANR-22-CE55-0010).
+
+The files under data/samples/ are synthetic, anonymized examples provided only
+to illustrate the expected input format. They are not real interview data.

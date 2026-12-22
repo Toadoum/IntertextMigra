@@ -1,12 +1,22 @@
-# IntertextMigra
+<div align="center">
+
+<img src="assets/banner.png" alt="IntertextMigra — experiential intertextuality across migration routes (SIGDIAL 2026)" width="100%">
+
+<br/>
 
 **Detecting Experiential Intertextuality Across Migration Routes: Beyond Surface Similarity in French Narratives**
 
+[![CI](https://github.com/Toadoum/IntertextMigra/actions/workflows/ci.yml/badge.svg)](https://github.com/Toadoum/IntertextMigra/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 [![SIGDIAL 2026](https://img.shields.io/badge/SIGDIAL-2026-orange.svg)](https://www.sigdial.org/)
+[![Cite](https://img.shields.io/badge/cite-CITATION.cff-A78BFA.svg)](CITATION.cff)
 
-> Toadoum Sari, Robin, Sais, Petit, Veniard, Jabbour & Delorme — **SIGDIAL 2026**
+*Toadoum Sari, Robin, Saïs, Petit, Veniard, Jabbour & Delorme — **SIGDIAL 2026***
+
+</div>
+
+---
 
 ## Overview
 
@@ -20,6 +30,31 @@ IntertextMigra detects *experiential intertextuality* — when two sentences fro
 | Hybrid Ridge (31 features) | 0.454 | 68.6% |
 
 **Key Findings**: LLMs outperform embeddings; few-shot hurts Qwen but helps Mistral (+144%); departure experiences are most universal; domain lexicon (130 terms) rivals neural models.
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    N["Narratives<br/>Balkan · trans-Saharan"] --> P["Sentence pairs<br/>+ expert scores"]
+    P --> F
+    subgraph F ["Similarity features (31)"]
+      direction TB
+      L["Lexical ×7"]
+      S["POS-structural ×4"]
+      C["Context-aware ×5 ★"]
+      E["Embeddings ×4"]
+      M["LLM scoring ×6"]
+    end
+    F --> H["Hybrid Ridge<br/>narrative-grouped CV"]
+    H --> R["Pearson r vs<br/>expert consensus"]
+    P -.-> A["Inter-annotator<br/>agreement"]
+    H -.-> T["Theme &<br/>trajectory analysis"]
+```
+
+Each sentence pair is scored by five families of similarity measures; a Ridge
+model over all 31 features, cross-validated with narratives kept in the same
+fold, gives the upper bound. Correlation is measured against the expert
+consensus, under the human noise ceiling.
 
 ## Installation
 
@@ -109,7 +144,9 @@ sbatch scripts/run_cluster.sh            # on cluster
 
 ## License
 
-Apache 2.0. Data is **not** covered — subject to ethical review.
+Code is licensed under [Apache 2.0](LICENSE). The migration narrative **data is
+NOT covered** by this license and is not distributed — see [NOTICE](NOTICE). Data
+access is subject to separate ethical review (ANR HYCI).
 
 ## Acknowledgements
 
