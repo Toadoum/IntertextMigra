@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: "IntertextMigra: Detecting Experiential Intertextuality Across Migration Routes"
+message: "If you use this software or its method, please cite the paper below."
+type: software
+authors:
+  - family-names: "Toadoum Sari"
+    given-names: "Sakayo"
+  - family-names: "Robin"
+    given-names: "Nelly"
+  - family-names: "Saïs"
+    given-names: "Lakhdar"
+  - family-names: "Petit"
+    given-names: "Véronique"
+  - family-names: "Veniard"
+    given-names: "Marie"
+  - family-names: "Jabbour"
+    given-names: "Saïd"
+  - family-names: "Delorme"
+    given-names: "Fabien"
+repository-code: "https://github.com/Toadoum/IntertextMigra"
+url: "https://github.com/Toadoum/IntertextMigra"
+license: Apache-2.0
+version: "1.0.0"
+keywords:
+  - intertextuality
+  - migration narratives
+  - discourse
+  - NLP
+  - French
+  - semantic similarity
+preferred-citation:
+  type: conference-paper
+  title: "Detecting Experiential Intertextuality Across Migration Routes: Beyond Surface Similarity in French Narratives"
+  authors:
+    - family-names: "Toadoum Sari"
+      given-names: "Sakayo"
+    - family-names: "Robin"
+      given-names: "Nelly"
+    - family-names: "Saïs"
+      given-names: "Lakhdar"
+    - family-names: "Petit"
+      given-names: "Véronique"
+    - family-names: "Veniard"
+      given-names: "Marie"
+    - family-names: "Jabbour"
+      given-names: "Saïd"
+    - family-names: "Delorme"
+      given-names: "Fabien"
+  collection-title: "Proceedings of SIGDIAL"
+  conference:
+    name: "SIGDIAL 2026"
+  year: 2026

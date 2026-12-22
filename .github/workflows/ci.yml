@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: test (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # The smoke tests only touch config + utils, so we install the light deps
+      # they need rather than the full stack (torch, transformers, spaCy models),
+      # which would make CI slow and flaky without testing anything extra.
+      - name: Install light test dependencies
+        run: python -m pip install --upgrade pip numpy scipy pyyaml pytest ruff
+
+      - name: Lint for real errors (syntax, undefined names)
+        run: ruff check --select E9,F63,F7,F82 .
+
+      - name: Byte-compile the package (syntax check)
+        run: python -m compileall -q intertextmigra tests
+
+      - name: Run smoke tests
+        env:
+          PYTHONPATH: .
+        run: pytest tests/ -v

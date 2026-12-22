@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="IntertextMigra — experiential intertextuality across migration routes, SIGDIAL 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#141B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <style>
+      .t { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+
+  <!-- intertextuality motif: two routes with links between parallel experiences -->
+  <g transform="translate(0,0)">
+    <!-- route A (upper) -->
+    <polyline points="900,118 960,100 1020,128 1080,104 1140,122 1206,108" fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.9"/>
+    <!-- route B (lower) -->
+    <polyline points="900,214 960,234 1020,206 1080,230 1140,210 1206,228" fill="none" stroke="url(#accent)" stroke-width="3" opacity="0.6"/>
+    <!-- intertextual links (parallel experiences, no shared vocabulary) -->
+    <g stroke="#A78BFA" stroke-width="1.6" stroke-dasharray="4 5" opacity="0.55">
+      <line x1="960" y1="100" x2="1020" y2="206"/>
+      <line x1="1080" y1="104" x2="1140" y2="210"/>
+      <line x1="1140" y1="122" x2="1080" y2="230"/>
+    </g>
+    <!-- nodes -->
+    <g fill="#7DD3FC">
+      <circle cx="960" cy="100" r="5"/><circle cx="1080" cy="104" r="5"/><circle cx="1140" cy="122" r="5"/>
+    </g>
+    <g fill="#A78BFA">
+      <circle cx="1020" cy="206" r="5"/><circle cx="1140" cy="210" r="5"/><circle cx="1080" cy="230" r="5"/>
+    </g>
+  </g>
+
+  <!-- kicker -->
+  <text class="t" x="64" y="78" fill="#7DD3FC" font-size="17" font-weight="700" letter-spacing="3">SIGDIAL 2026 · APACHE-2.0 · FRENCH NLP</text>
+
+  <!-- title -->
+  <text class="t" x="62" y="150" fill="#F2F5FB" font-size="64" font-weight="800">IntertextMigra</text>
+
+  <!-- accent rule -->
+  <rect x="64" y="172" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- subtitle -->
+  <text class="t" x="64" y="212" fill="#AEB7CE" font-size="23" font-weight="500">Experiential intertextuality across migration routes — beyond surface similarity</text>
+
+  <!-- method-family chips -->
+  <g class="t" font-size="16" font-weight="600">
+    <rect x="64"  y="262" width="88"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="108" y="285" fill="#DCE3F4" text-anchor="middle">Lexical</text>
+    <rect x="164" y="262" width="150" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="239" y="285" fill="#DCE3F4" text-anchor="middle">POS-structural</text>
+    <rect x="326" y="262" width="88"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="370" y="285" fill="#DCE3F4" text-anchor="middle">Context</text>
+    <rect x="426" y="262" width="118" height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="485" y="285" fill="#DCE3F4" text-anchor="middle">Embeddings</text>
+    <rect x="556" y="262" width="58"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="585" y="285" fill="#DCE3F4" text-anchor="middle">LLM</text>
+    <rect x="626" y="262" width="82"  height="36" rx="18" fill="#1C2440" stroke="#2E3A5E"/>
+    <text x="667" y="285" fill="#DCE3F4" text-anchor="middle">Hybrid</text>
+  </g>
+</svg>
